@@ -8,7 +8,12 @@ and send them to a chosen agent in herdr as its next message.
   `src/review.js`, one Node script, with `src/open-pane.sh` as the herdr
   launcher. `README.md` documents the keys and flags. Update it in the
   same change as the behavior.
-- Write a spec in `docs/specs/` before you build a feature. Settle open
+- Write a spec before you build a feature. Specs, tickets and plans are
+  GitHub issues in this repo, made with the `gh` CLI
+  (`docs/agents/issue-tracker.md`): publish them there without asking
+  where, and write a local file only when the user asks for one. Only
+  `ready-for-agent` and `ready-for-human` are triage labels
+  (`docs/agents/triage-labels.md`). Settle open
   design questions with a throwaway prototype in `prototypes/`. Delete the
   prototype once the spec records the outcome.
 - Run `npm test` before every commit. A change in the launcher or the
